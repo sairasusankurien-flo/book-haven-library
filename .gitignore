@@ -1,0 +1,23 @@
+
+# Environment variables
+.env
+.env.*
+
+# Allow example configuration
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
