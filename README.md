@@ -5,13 +5,13 @@ A desktop library management application built with **Python, Tkinter and MySQL*
 ## Screenshots
 
 ### Overview
-![Book Haven dashboard](screenshots/dashboard.png)
+![Book Haven dashboard](dashboard.png)
 
 ### Book inventory
-![Book inventory](screenshots/book-inventory.png)
+![Book inventory](book-inventory.png)
 
 ### Activity reports
-![Activity reports](screenshots/activity-reports.png)
+![Activity reports](activity-reports.png)
 
 ## Features
 
